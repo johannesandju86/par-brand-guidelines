@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <title>PAR Concept 02 - Tiga Bidang Selaras</title>
+  <g id="background">
+    <rect width="240" height="240" rx="16" fill="#F7F5F0"/>
+  </g>
+  <g id="logomark-tiga-bidang" transform="translate(20, 20) scale(2)">
+    <!-- Continuous Modular Diagonal-Horizontal Ribbons forming abstract P/A/R flow -->
+    <polygon id="ribbon-1" points="16,86 34,86 54,14 36,14" fill="#0F2E34"/>
+    <polygon id="ribbon-2" points="48,46 84,46 76,30 40,30" fill="#5A7D76"/>
+    <polygon id="ribbon-3" points="48,86 66,86 84,54 66,54" fill="#C8643C"/>
+  </g>
+</svg>

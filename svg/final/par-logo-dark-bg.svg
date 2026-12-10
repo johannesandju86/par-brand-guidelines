@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 120" width="840" height="240">
+  <title>PAR - Dark Background Logo (Reversed Full Color)</title>
+  <g id="par-symbol" transform="translate(10, 10)">
+    <rect id="pillar-amanah" x="16" y="14" width="20" height="72" fill="#F7F5F0"/>
+    <path id="loop-prakarsa" d="M 42 14 H 64 A 24 24 0 0 1 64 62 H 42 V 46 H 64 A 8 8 0 0 0 64 30 H 42 Z" fill="#F7F5F0"/>
+    <rect id="cornerstone-rintis" x="42" y="70" width="16" height="16" fill="#C8643C"/>
+  </g>
+  <g id="par-wordmark" transform="translate(120, 0)">
+    <text x="0" y="68" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="6" fill="#F7F5F0">PAR</text>
+    <text x="2" y="92" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="2.4" fill="#9EB5B9">PT PRAKARSA AMANAH RINTIS</text>
+  </g>
+</svg>

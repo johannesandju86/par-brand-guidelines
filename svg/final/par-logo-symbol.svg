@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="500" height="500">
+  <title>PAR - Logomark Symbol (Full Color)</title>
+  <g id="par-symbol">
+    <rect id="pillar-amanah" x="16" y="14" width="20" height="72" fill="#0F2E34"/>
+    <path id="loop-prakarsa" d="M 42 14 H 64 A 24 24 0 0 1 64 62 H 42 V 46 H 64 A 8 8 0 0 0 64 30 H 42 Z" fill="#0F2E34"/>
+    <rect id="cornerstone-rintis" x="42" y="70" width="16" height="16" fill="#C8643C"/>
+  </g>
+</svg>

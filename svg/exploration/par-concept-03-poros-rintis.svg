@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <title>PAR Concept 03 - Poros Rintis</title>
+  <g id="background">
+    <rect width="240" height="240" rx="16" fill="#F7F5F0"/>
+  </g>
+  <g id="logomark-poros-rintis" transform="translate(20, 20) scale(2)">
+    <!-- Survey Boundary Brackets & Pivot Core -->
+    <path id="bracket-top-left" d="M 16 46 V 16 H 46 V 28 H 28 V 46 Z" fill="#0F2E34"/>
+    <path id="bracket-bottom-right" d="M 84 54 V 84 H 54 V 72 H 72 V 54 Z" fill="#0F2E34"/>
+    <path id="pivot-arc" d="M 54 16 A 30 30 0 0 1 84 46 H 54 Z" fill="#C8643C"/>
+    <rect id="anchor-dot" x="16" y="72" width="12" height="12" fill="#5A7D76"/>
+  </g>
+</svg>
